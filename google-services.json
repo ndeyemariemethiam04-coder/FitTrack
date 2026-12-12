@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "398320178921",
+    "project_id": "fittrack-3162c",
+    "storage_bucket": "fittrack-3162c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:398320178921:android:7b4adbb36295d2c01a4278",
+        "android_client_info": {
+          "package_name": "com.marieme.fittrack"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCB15Q9CIuzGYTUu32B-nZYwUsoXppwXiU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
