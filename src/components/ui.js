@@ -133,7 +133,7 @@ export function Sheet({ visible, onClose, title, children }) {
   return (
     <Modal visible={visible} animationType="slide" transparent onRequestClose={onClose}>
       <KeyboardAvoidingView
-        behavior={Platform.OS === 'ios' ? 'padding' : 'height'}
+        behavior="padding"
         style={{ flex: 1, justifyContent: 'flex-end', backgroundColor: 'rgba(0,0,0,0.65)' }}
       >
         <Pressable style={{ flex: 1 }} onPress={onClose} />
